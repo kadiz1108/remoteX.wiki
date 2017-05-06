@@ -6,3 +6,12 @@
 ** schematics from above link does NOT fit to our ir receiver (data / voltage pin order)  
  -> refer to : http://www.raspberry-pi-geek.com/Archive/2014/03/Controlling-your-Pi-with-an-infrared-remote
 3. setting up lirc following alexba.in blog
+4. ir receiver setup successful!
+
+0506 cont'd
+1. setup IR emitter
+** used another 220 ohm resister between 5V - ir pin  
+** more understandable : http://digitaljunky.io/control-your-home-appliances-from-the-web-using-a-raspberry-pi/
+2. use irrecord to make new lircd.conf
+3. test irsend -> Successful!
+
