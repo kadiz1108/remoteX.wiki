@@ -9,7 +9,7 @@
 4. ir receiver setup successful!
 
 0506 cont'd
-1. setup IR emitter
+1. setup IR emitter  
 ** used another 220 ohm resister between 5V - ir pin  
 ** more understandable : http://digitaljunky.io/control-your-home-appliances-from-the-web-using-a-raspberry-pi/
 2. use irrecord to make new lircd.conf
