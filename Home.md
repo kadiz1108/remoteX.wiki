@@ -13,5 +13,6 @@
 ** used another 220 ohm resister between 5V - ir pin  
 ** more understandable : http://digitaljunky.io/control-your-home-appliances-from-the-web-using-a-raspberry-pi/
 2. use irrecord to make new lircd.conf
-3. test irsend -> Successful!
+3. test irsend -> Successful!  
+?? how exactly should I be naming the irsend referred conf name?
 
