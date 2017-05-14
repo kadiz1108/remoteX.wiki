@@ -16,3 +16,7 @@
 3. test irsend -> Successful!  
 ?? how exactly should I be naming the irsend referred conf name?
 
+0514  
+- node version upgrade for pi zero : https://github.com/sdesalas/node-pi-zero  
+** different from pi 3
+- testing with node-lirc module...
